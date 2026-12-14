@@ -463,9 +463,9 @@ dependencies = [
 
 [[package]]
 name = "gitfrog"
-version = "0.1.3"
+version = "1.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d5c96f10ee37142a17372289fac99aa1408b39db5393fac27e9d3281c4779457"
+checksum = "78d89af591269ca7ab21a3576b1d4327d96e08106dfa30d9065e3641ec295f91"
 dependencies = [
  "futures",
  "log",
@@ -493,7 +493,7 @@ dependencies = [
 
 [[package]]
 name = "grawler"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "clap",
  "cli-logger",

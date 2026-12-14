@@ -93,7 +93,7 @@ pub async fn perform(args: Check) {
         .into_iter()
         .map(Result::unwrap)
         .zip(contexts)
-        .filter(|(res, _)| !res.state.is_open() || args.show_open)
+        .filter(|(res, _)| !res.state.is_active() || args.show_open)
     {
         let is_assigned_to_us = context.assignee == username;
         let is_assigned_to_all = username.is_none() || context.assignee.is_none();
@@ -112,7 +112,7 @@ pub async fn perform(args: Check) {
             log::warn!("Assignee: @{assignee}");
         }
 
-        if !result.state.is_open() {
+        if !result.state.is_active() {
             exit_code = 1;
         }
     }
